@@ -6,7 +6,7 @@ This repository holds **releases only**; the source isn't published here. More a
 
 ## Run it
 
-The hub is a container image for linux/amd64 and linux/arm64:
+The hub is a container image for linux/amd64:
 
 ```sh
 docker pull ghcr.io/hutsonlabs/hearth:latest
